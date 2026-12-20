@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.50 moved Material into a separate package and marks
+    # package:flutter/material.dart as deprecated. The project keeps the
+    # course import so it also builds on the older Flutter used in the lab.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**
+    - web/**
