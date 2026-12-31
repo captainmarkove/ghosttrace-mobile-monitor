@@ -75,11 +75,11 @@ Permissions are enforced inside the service layer as well as in the UI, so a scr
 
 ## Demo accounts
 
-| Role | Email | Password |
-| --- | --- | --- |
-| Security Lead | `jamshaid@ghosttrace.local` | `lead123` |
-| SOC Analyst | `faizan@ghosttrace.local` | `analyst123` |
-| Platform Engineer | `engineer@ghosttrace.local` | `engineer123` |
+| Role | Password |
+| --- | --- |
+| Security Lead | `lead123` |
+| SOC Analyst | `analyst123` |
+| Platform Engineer | `engineer123` |
 
 On the login screen, tap an account to fill in the form. After about 8 seconds the first new alert arrives.
 
@@ -153,12 +153,7 @@ Dark theme with one blue accent and thin borders. Colour carries meaning only: s
 - Accounts and actions live in memory and reset when the app restarts.
 - Push notifications for critical alerts and a longer risk history need the real backend.
 
-## Authors
-
-| Name | Registration No |
-| --- | --- |
-| Jamshaid Fareed | FA23-BCT-014 |
-| Faizan Ikram | FA23-BCT-010 |
+## Course
 
 Course: CSC303 Mobile Application Development, instructor Sara Ali.
 COMSATS University Islamabad, Islamabad Campus.
